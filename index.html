@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090307">
+<title>Для тебя 🌹</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Georgia,serif}
+body{min-height:100vh;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 50% 45%,#40101d 0%,#190710 43%,#050306 100%);display:grid;place-items:center}
+.scene{position:relative;width:100%;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;isolation:isolate}
+.glow{position:absolute;width:min(78vw,440px);aspect-ratio:1;border-radius:50%;background:#ff174c;filter:blur(95px);opacity:.2;animation:pulse 3s ease-in-out infinite;z-index:-1}
+h1{font-size:clamp(34px,8vw,58px);font-weight:normal;letter-spacing:2px;margin:12px 0 0;text-shadow:0 0 18px #ff456e,0 0 40px #b00036}
+.sub{font-size:18px;letter-spacing:3px;color:#f5c7d2;margin-top:14px}
+.rose{width:min(72vw,330px);height:auto;overflow:visible;filter:drop-shadow(0 0 18px #ff315e);animation:float 4s ease-in-out infinite}
+.petals{transform-origin:160px 150px;animation:bloom 2.4s cubic-bezier(.2,.8,.2,1) both}
+.petal{fill:url(#red);stroke:#ff91a9;stroke-width:1.2}
+.leaf{fill:#174d32;stroke:#6ca77c;stroke-width:1.4}
+.stem{fill:none;stroke:#34744c;stroke-width:7;stroke-linecap:round}
+.spark{position:absolute;width:4px;height:4px;border-radius:50%;background:#ffd9e2;box-shadow:0 0 10px 3px #ff8ca8;animation:twinkle 2.5s infinite ease-in-out}
+.s1{top:18%;left:18%}.s2{top:29%;right:16%;animation-delay:.7s}.s3{bottom:22%;left:24%;animation-delay:1.2s}.s4{bottom:18%;right:22%;animation-delay:.4s}.s5{top:48%;left:9%;animation-delay:1.6s}.s6{top:56%;right:10%;animation-delay:.9s}
+@keyframes pulse{50%{opacity:.34;transform:scale(1.12)}}@keyframes float{50%{transform:translateY(-10px)}}@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.5)}50%{opacity:1;transform:scale(1.5)}}@keyframes bloom{from{transform:scale(.35);opacity:0}to{transform:scale(1);opacity:1}}
+.note{margin-top:22px;color:#e8b8c5;font-size:15px;letter-spacing:1px}
+</style>
+</head>
+<body>
+<main class="scene">
+  <div class="glow"></div>
+  <i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i>
+  <i class="spark s4"></i><i class="spark s5"></i><i class="spark s6"></i>
+  <svg class="rose" viewBox="0 0 320 360" role="img" aria-label="Красная роза">
+    <defs>
+      <radialGradient id="red" cx="45%" cy="35%" r="70%">
+        <stop offset="0" stop-color="#ff9aaf"/><stop offset=".38" stop-color="#ed1748"/><stop offset="1" stop-color="#69051f"/>
+      </radialGradient>
+      <linearGradient id="stemg" x1="0" x2="1"><stop stop-color="#163d2b"/><stop offset="1" stop-color="#68a477"/></linearGradient>
+    </defs>
+    <path class="stem" d="M160 166 C158 220 171 274 154 330"/>
+    <path class="leaf" d="M159 245 C117 203 77 218 91 250 C110 274 142 267 159 245Z"/>
+    <path class="leaf" d="M162 286 C193 245 237 252 226 282 C211 306 182 302 162 286Z"/>
+    <g class="petals">
+      <path class="petal" d="M160 164 C104 153 89 107 117 72 C142 40 191 52 207 84 C225 119 201 151 160 164Z"/>
+      <path class="petal" d="M160 159 C119 125 132 66 168 58 C205 51 228 88 209 121 C199 139 179 151 160 159Z"/>
+      <path class="petal" d="M158 164 C92 164 72 128 91 99 C105 78 132 83 145 105 C155 124 149 143 158 164Z"/>
+      <path class="petal" d="M162 163 C212 153 242 119 224 91 C208 68 184 82 177 105 C171 126 183 143 162 163Z"/>
+      <path class="petal" d="M160 160 C129 139 137 105 161 94 C188 82 207 108 194 132 C186 146 174 154 160 160Z"/>
+      <path class="petal" d="M160 164 C132 177 103 163 105 140 C108 117 132 114 147 130 C157 141 153 153 160 164Z"/>
+      <path class="petal" d="M160 164 C189 179 218 161 214 139 C210 117 188 115 174 132 C165 143 169 154 160 164Z"/>
+      <path class="petal" d="M160 160 C143 145 149 124 163 119 C180 114 190 130 181 144 C176 153 168 157 160 160Z"/>
+    </g>
+  </svg>
+  <h1>Для тебя</h1>
+  <div class="sub">С теплом и нежностью</div>
+  <div class="note">🌹 Пусть этот день будет прекрасным 🌹</div>
+</main>
+</body>
+</html>
